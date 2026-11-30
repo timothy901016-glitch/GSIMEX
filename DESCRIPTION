@@ -1,0 +1,29 @@
+Package: GSIMEX
+Type: Package
+Title: Generalized SIMEX Estimation with Measurement Error
+Version: 0.1.0
+Authors@R: c(
+    person(
+      given = "Chien-Chi",
+      family = "Tseng",
+      email = "timothy.901016@gmail.com",
+      role = c("aut", "cre")
+    ),
+    person(
+      given = "Li-Pang",
+      family = "Chen",
+      role = "aut"
+    )
+  )
+Description: Implements Generalized SIMEX (GSIMEX) methods for regression models with measurement error. The package provides model-specific and user-specified loss function approaches for estimating regression coefficients, along with various extrapolation model selection methods and standard error estimation procedures, including asymptotic and bootstrap approaches.
+License: GPL-3
+Encoding: UTF-8
+LazyData: true
+Imports:
+  dplyr, survival, numDeriv, stats
+Config/roxygen2/version: 8.1.1
+Author: Chien-Chi Tseng [aut, cre], Li-Pang Chen [aut]
+Maintainer: Chien-Chi Tseng <timothy.901016@gmail.com>
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3

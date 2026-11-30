@@ -1,0 +1,12 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+renv/library/
+renv/python/
+renv/staging/
+*.png
+*.pdf
+.httr-oauth
+.DS_Store
+.quarto

@@ -27,3 +27,5 @@ Maintainer: Chien-Chi Tseng <timothy.901016@gmail.com>
 Suggests: 
     testthat (>= 3.0.0)
 Config/testthat/edition: 3
+URL: https://github.com/timothy901016-glitch/GSIMEX
+BugReports: https://github.com/timothy901016-glitch/GSIMEX/issues
